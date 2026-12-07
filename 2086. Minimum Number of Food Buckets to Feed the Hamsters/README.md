@@ -11,7 +11,7 @@ Return the minimum number of food buckets you should place at empty indices to f
 
 ## Example 1
 
-![Image]()
+![Image](https://assets.leetcode.com/uploads/2022/11/01/example1.png)
 
 Input: hamsters = "H..H"
 
@@ -23,7 +23,7 @@ It can be shown that if we place only one food bucket, one of the hamsters will 
 
 ## Example 2
 
-![Image]()
+![Image](https://assets.leetcode.com/uploads/2022/11/01/example2.png)
 
 Input: hamsters = ".H.H."
 
@@ -33,7 +33,7 @@ Explanation: We place one food bucket at index 2.
 
 ## Example 3
 
-![Image]()
+![Image](https://assets.leetcode.com/uploads/2022/11/01/example3.png)
 
 Input: hamsters = ".HHH."
 
